@@ -1,5 +1,6 @@
 
-'''Extracting key points from Images'''
+'''Extracting key points from Images
+Run with: venv_mp activated'''
 
 import cv2
 import numpy as np
