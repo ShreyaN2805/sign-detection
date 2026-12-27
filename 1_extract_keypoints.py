@@ -1,7 +1,5 @@
-"""
-SCRIPT 1 — Extract Keypoints from Images
-Run with: venv_mp activated
-"""
+
+'''Extracting key points from Images'''
 
 import cv2
 import numpy as np
