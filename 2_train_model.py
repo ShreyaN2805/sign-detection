@@ -1,5 +1,5 @@
 """
-SCRIPT 2 — Train Model
+Training the model
 Run with: venv_tf activated
 """
 
