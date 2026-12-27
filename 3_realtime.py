@@ -1,5 +1,5 @@
 """
-SCRIPT 3 — Real-time Detection
+Real-time Detection so that the model can take images and frames as input
 Run with: venv_tf activated
 Press Q to quit
 """
